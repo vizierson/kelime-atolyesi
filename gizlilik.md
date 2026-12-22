@@ -2,21 +2,21 @@
 layout: sayfa
 title: Gizlilik Politikası
 permalink: /gizlilik/
-description: Kelime Atölyesi hangi verileri nerede işler.
+description: YDS Atölyesi hangi verileri nerede işler.
 ---
 
 # Gizlilik Politikası
 
 <p class="tarih">Son güncelleme: {{ site.guncelleme }}</p>
 
-Kelime Atölyesi, YDS ve YÖKDİL'e hazırlananlar için bir kelime kartı uygulamasıdır. Bu metin, uygulamayı kullanırken
+YDS Atölyesi, YDS ve YÖKDİL'e hazırlananlar için bir kelime kartı uygulamasıdır. Bu metin, uygulamayı kullanırken
 hangi verilerin nerede işlendiğini ve 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) kapsamındaki haklarını anlatır.
 
 <div class="ozet" markdown="1">
 **Kısaca**
 
-- Hesap açman gerekmez; adını, e-postanı ya da telefon numaranı istemeyiz.
-- Çalışma ilerlemen yalnız telefonunda tutulur; bize gönderilmez.
+- Hesap açman gerekmez; e-postanı ya da telefon numaranı istemeyiz. Profiline istersen yalnız bir ad yazabilirsin.
+- Çalışma ilerlemen telefonunda ve iPhone'da kendi iCloud hesabında tutulur; bize gönderilmez.
 - Reklam, analiz ya da izleme aracı kullanmayız.
 - Ödemeyi Apple ya da Google alır. Premium'unu doğrulamak için RevenueCat hizmetini kullanırız.
 - Hata bildirimi ya da destek için bize e-posta yazarsan, e-postanı yalnız yanıt vermek ve içeriği düzeltmek için kullanırız.
@@ -28,16 +28,24 @@ hangi verilerin nerede işlendiğini ve 6698 sayılı Kişisel Verilerin Korunma
 
 ## Telefonunda kalan veriler
 
-Şunlar yalnız telefonunda, uygulamanın kendi veritabanında saklanır ve bize gönderilmez:
+Şunlar telefonunda, uygulamanın kendi veritabanında saklanır ve bize gönderilmez:
 
 - kart ilerlemen (hangi kartı ne zaman çalıştığın, verdiğin cevaplar), serin ve puanların,
 - kendi eklediğin kartlar ve favorilerin,
+- profilinde yazdığın ad (isteğe bağlı),
 - ayarların (sınav, sınav tarihi, günlük hedef, hatırlatma saati, tema),
 - 7 günlük denemenin başlangıç tarihi.
 
 Telefonunda iCloud Yedekleme ya da Google yedeklemesi açıksa bu veriler cihaz yedeğine dahil olabilir; bu yedekler
 Apple'ın ya da Google'ın koşullarına tabidir. Uygulamayı sildiğinde telefondaki veriler de silinir. İlerlemeni istediğin
 zaman uygulamada **Ayarlar › Verilerim › İlerlemeyi sıfırla** ile silebilirsin.
+
+## iCloud yedeği (iPhone)
+
+iPhone'da iCloud'a giriş yaptıysan uygulama yukarıdaki verilerin sıkıştırılmış bir kopyasını kendi iCloud hesabında,
+Apple'ın iCloud anahtar-değer deposunda tutar. Böylece uygulamayı silip yüklediğinde ya da yeni bir iPhone'a geçtiğinde
+ilerlemen geri gelir. 7 günlük denemenin başlangıç tarihi de burada durur; bu yüzden uygulamayı silip yüklemek
+denemeyi baştan başlatmaz. Bu kopya bize gönderilmez ve biz ona erişemeyiz; Apple'ın iCloud koşullarına tabidir.
 
 ## Satın almalar ve RevenueCat
 
@@ -97,8 +105,8 @@ işlemeyiz.
 ## Hakların
 
 KVKK'nın 11. maddesi uyarınca kişisel verilerinin işlenip işlenmediğini öğrenme, bilgi isteme, düzeltilmesini ya da
-silinmesini isteme ve diğer haklarını kullanabilirsin. Bunun için {% include iletisim.html %} adresine yaz. Uygulama seni
-tanıyan bir bilgi tutmadığı için, satın alma kayıtlarınla ilgili taleplerde mağazanın sana e-postayla gönderdiği sipariş
+silinmesini isteme ve diğer haklarını kullanabilirsin. Bunun için {% include iletisim.html %} adresine yaz. Biz seni
+tanıyan bir bilgi tutmadığımız için, satın alma kayıtlarınla ilgili taleplerde mağazanın sana e-postayla gönderdiği sipariş
 numarasını (Apple'da "Order ID", Google'da "GPA." ile başlayan numara) eklemen işimizi kolaylaştırır.
 
 ## Değişiklikler

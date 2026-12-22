@@ -2,7 +2,7 @@
 layout: sayfa
 ---
 
-# Kelime Atölyesi
+# YDS Atölyesi
 
 YDS ve YÖKDİL'e hazırlananlar için kelime kartları, tekrar planı ve kelime oyunları. iPhone ve Android'de.
 

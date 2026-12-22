@@ -2,7 +2,7 @@
 layout: sayfa
 title: Destek
 permalink: /destek/
-description: Kelime Atölyesi destek ve sık sorulanlar.
+description: YDS Atölyesi destek ve sık sorulanlar.
 ---
 
 # Destek
@@ -41,12 +41,14 @@ sipariş geçmişindeki satın almadan iade iste.
 
 ### Uygulamayı silip yükledim, ilerlemem kayboldu
 
-Çalışma ilerlemen yalnız telefonunda tutulur. Cihaz yedeğinden (iCloud ya da Google yedeği) geri yüklemediysen yeniden
-yüklemede geri gelmez. Premium'unu ise **Satın alımları geri yükle** ile geri alabilirsin.
+iPhone'da ilerlemen kendi iCloud hesabına da yedeklenir. Aynı Apple kimliğiyle iCloud'a girişliysen uygulama ilk
+açılışta yedeği bulur ve geri yüklemeyi önerir. Android'de ilerleme telefonun Google yedeğiyle gelir; yedekten geri
+yüklemediysen yeniden yüklemede geri gelmez. Premium'unu iki telefonda da **Satın alımları geri yükle** ile geri
+alabilirsin.
 
 ### Hatırlatma bildirimi gelmiyor
 
-Telefonunun ayarlarında Kelime Atölyesi için bildirim izninin açık olduğunu ve uygulamada
+Telefonunun ayarlarında YDS Atölyesi için bildirim izninin açık olduğunu ve uygulamada
 **Ayarlar › Hatırlatma**'nın açık olduğunu kontrol et.
 
 ## Belgeler

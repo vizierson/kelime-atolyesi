@@ -2,18 +2,18 @@
 layout: sayfa
 title: Kullanım Koşulları
 permalink: /kosullar/
-description: Kelime Atölyesi kullanım koşulları, deneme ve Premium planları.
+description: YDS Atölyesi kullanım koşulları, deneme ve Premium planları.
 ---
 
 # Kullanım Koşulları
 
 <p class="tarih">Son güncelleme: {{ site.guncelleme }}</p>
 
-Kelime Atölyesi'ni indirerek ya da kullanarak bu koşulları kabul etmiş olursun.
+YDS Atölyesi'ni indirerek ya da kullanarak bu koşulları kabul etmiş olursun.
 
 ## Uygulama
 
-Kelime Atölyesi, YDS ve YÖKDİL'e hazırlananlar için kelime kartları, tekrar planı ve kelime oyunları sunan bir çalışma
+YDS Atölyesi, YDS ve YÖKDİL'e hazırlananlar için kelime kartları, tekrar planı ve kelime oyunları sunan bir çalışma
 aracıdır. Sınavda belirli bir başarıyı garanti etmez.
 
 ## 7 günlük deneme ve ücretsiz kullanım

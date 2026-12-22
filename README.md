@@ -1,4 +1,4 @@
-# Kelime Atölyesi sitesi
+# YDS Atölyesi sitesi
 
 Uygulamanın gizlilik politikası, kullanım koşulları ve destek sayfaları. GitHub Pages yayınlıyor:
 https://vizierson.github.io/kelime-atolyesi/

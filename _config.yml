@@ -1,4 +1,4 @@
-title: Kelime Atölyesi
+title: YDS Atölyesi
 description: YDS ve YÖKDİL için kelime kartları
 lang: tr
 baseurl: /kelime-atolyesi
@@ -10,7 +10,7 @@ iletisim: "nurettinveziroglu@gmail.com"
 veri_sorumlusu: Nurettin Veziroğlu
 
 # Gizlilik politikası ve kullanım koşullarındaki "son güncelleme" tarihi
-guncelleme: 16 Kasım 2026
+guncelleme: 22 Aralık 2026
 
 markdown: kramdown
 exclude:
